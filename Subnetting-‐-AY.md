@@ -20,7 +20,7 @@ Subnet Table:
 <img width="538" height="282" alt="image" src="https://github.com/user-attachments/assets/9810805a-6e36-454d-bcd8-96247492217b" />
 
 IP Addr. Classes: A, B, C, D and E
-A: 1.0.0.0 - 127.255.255.255 /8 (Typically for ISPs and large corporations)
-B: 128.0.0.0 - 191.255.255.255 /16 (Universities and medium-sized businesses)
-C: 192.0.0.0 - 223.255.255.255 /24 (Small businesses and home networks
-D and E: Multicasting (streaming, stock market data, research)
+- A: 1.0.0.0 - 127.255.255.255 /8 (Typically for ISPs and large corporations)
+- B: 128.0.0.0 - 191.255.255.255 /16 (Universities and medium-sized businesses)
+- C: 192.0.0.0 - 223.255.255.255 /24 (Small businesses and home networks
+- D and E: Multicasting (streaming, stock market data, research)
